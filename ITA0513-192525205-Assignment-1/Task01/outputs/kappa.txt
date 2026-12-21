@@ -1,0 +1,14 @@
+Approach A
+  E1R1 vs E2R1: not filled yet
+  E1R1 vs E3R1: not filled yet
+  E2R1 vs E3R1: not filled yet
+  E1R1 vs E1R2: not filled yet
+  E2R1 vs E2R2: not filled yet
+  E3R1 vs E3R2: not filled yet
+Approach B
+  E1R1 vs E2R1: not filled yet
+  E1R1 vs E3R1: not filled yet
+  E2R1 vs E3R1: not filled yet
+  E1R1 vs E1R2: not filled yet
+  E2R1 vs E2R2: not filled yet
+  E3R1 vs E3R2: not filled yet
